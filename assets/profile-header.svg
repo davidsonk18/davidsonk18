@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Rey David — Software Engineering Student</title>
+  <desc id="desc">Dark blue engineering notebook with a custom Pixel-inspired display and mint green details.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14262F"/>
+      <stop offset="1" stop-color="#10171E"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#203E3A"/>
+      <stop offset="1" stop-color="#162825"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#A5C4C0" stroke-opacity=".09"/>
+    </pattern>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 4H1" stroke="#081617" stroke-opacity=".33"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="380" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#background)"/>
+    <rect x="715" width="485" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" rx="22" fill="none" stroke="#354B53" stroke-width="2"/>
+    <path d="M0 0H14V380H0Z" fill="#B5F5B8"/>
+    <path d="M715 0V380" stroke="#344A50" stroke-dasharray="5 8"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="1.2">
+      <circle cx="65" cy="60" r="5" fill="#B5F5B8"/>
+      <text x="84" y="66" fill="#B5F5B8">DAVIDSONK18</text>
+      <text x="648" y="66" fill="#839E9F" text-anchor="end">DEV / MX</text>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="57" y="151" font-size="78" font-weight="700" letter-spacing="-3" fill="#F3F4EC">Rey David<tspan fill="#B5F5B8">.</tspan></text>
+      <text x="62" y="204" font-size="29" font-weight="600" fill="#D3DFDC">Software Engineering Student</text>
+      <text x="63" y="251" font-size="22" fill="#9CB1B2">Code, hardware &amp; ideas in motion.</text>
+    </g>
+    <path d="M64 291H648" stroke="#354B53"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#E7EEE8">
+      <rect x="64" y="313" width="22" height="22" rx="5" fill="#B5F5B8"/>
+      <path d="m71 320 4 4-4 4m6 0h3" fill="none" stroke="#142D24" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="96" y="329">PYTHON</text>
+      <rect x="237" y="313" width="22" height="22" rx="5" fill="#FFC976"/>
+      <path d="M248 318v12m-6-6h12" stroke="#47341C" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="269" y="329">LOCAL AI</text>
+      <rect x="430" y="313" width="22" height="22" rx="5" fill="#A2D2E8"/>
+      <path d="M436 320h10v8h-10zM439 317v3m4-3v3m-4 8v3m4-3v3" stroke="#203B47" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <text x="462" y="329">ROBOTICS</text>
+    </g>
+    <g fill="none" stroke="#42645F" stroke-width="2">
+      <path d="M742 112h42l24 25h20M742 255h40l31-31h17M1073 141h42l40-40h45M1073 227h43l30 30h54"/>
+      <circle cx="742" cy="112" r="4" fill="#101E29" stroke="#B5F5B8"/>
+      <circle cx="742" cy="255" r="4" fill="#101E29" stroke="#B5F5B8"/>
+      <circle cx="1155" cy="101" r="4" fill="#101E29" stroke="#FFC976"/>
+      <circle cx="1146" cy="257" r="4" fill="#101E29" stroke="#FFC976"/>
+    </g>
+    <rect x="808" y="82" width="288" height="193" rx="31" fill="#0B151B" stroke="#688480" stroke-width="2.5"/>
+    <rect x="818" y="92" width="268" height="173" rx="24" fill="#1E3237"/>
+    <rect x="830" y="105" width="244" height="145" rx="20" fill="url(#screen)" stroke="#52796B" stroke-width="1.5"/>
+    <path d="M862 148h46m84 0h46" stroke="#B5F5B8" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+    <rect x="867" y="165" width="35" height="52" rx="17" fill="#B5F5B8"/>
+    <rect x="998" y="165" width="35" height="52" rx="17" fill="#B5F5B8"/>
+    <rect x="831" y="106" width="242" height="143" rx="19" fill="url(#scanlines)"/>
+    <path d="M842 123h12m-12 0v12m220 99h-12m12 0v-12" fill="none" stroke="#B5F5B8" stroke-width="1.5" opacity=".42"/>
+    <circle cx="952" cy="94" r="2.5" fill="#83A29C"/>
+    <path d="M924 260h56" stroke="#617A77" stroke-width="2" stroke-linecap="round"/>
+    <path d="M844 288H1060" stroke="#42645F" stroke-dasharray="3 5"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1.1">
+      <text x="952" y="313" text-anchor="middle" fill="#9CB1B2">PIXEL / DESKTOP COMPANION</text>
+      <circle cx="910" cy="335" r="4" fill="#B5F5B8"/>
+      <text x="925" y="340" fill="#B5F5B8">ONLINE</text>
+    </g>
+  </g>
+</svg>

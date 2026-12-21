@@ -1,68 +1,29 @@
-# Hello, world! I'm Rey David Ayala Noriega 👋
+<img src="assets/profile-header.svg" alt="Rey David — Software Engineering Student. Code, hardware and ideas in motion." width="100%" />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Software%20Engineer%20in%20Training&fontSize=40&animation=fadeIn" width="100%" />
-</div>
+I'm a Software Engineering student at UAdeO, Mexico. I enjoy building software that interacts with the real world, from a desktop assistant that responds to voice commands to a mobile robot controlled through an app.
 
-## 👨‍💻 About Me
+Working with **Python, C# and web technologies**, I'm interested in local AI, backend development and robotics.
 
-* 🎓 Software Engineering student at the **Universidad Autónoma de Occidente (UAdeO)**.
-* 📍 Based in **Culiacán, Sinaloa, Mexico**.
-* 💡 Focused on building logical solutions and learning new technologies.
-* 🤝 Always open to collaborating on open-source projects and programming challenges.
+## Selected projects
 
----
+| Project | What it's about |
+| :--- | :--- |
+| **[Pixel](https://github.com/davidsonk18/pixelasistente)** | A desktop companion with an animated face, voice recognition, speech and a local AI model powered by Ollama. <br> `Python` `Ollama` `Whisper` |
+| **[LittleCheeseWorks](https://github.com/davidsonk18/LittleCheeseWorks)** | University robotics project (fork) for a low-cost autonomous delivery robot, with a mobile app, ESP32 firmware and a backend API. <br> `ESP32` `React Native` `ASP.NET Core` |
+| **[Medical Project](https://github.com/davidsonk18/Proyectomedicouadeo)** | A C# backend for a university medical system, organized into controllers, services and repositories. <br> `C#` `.NET` |
+| **[Voice Recorder](https://github.com/davidsonk18/VoiceRecorder)** | A small Python experiment in capturing and recording audio. <br> `Python` |
 
-## 🛠️ Tech Stack
+## Tools of the trade
 
-### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python · C# · JavaScript · HTML · CSS |
+| Backend & APIs | Flask · ASP.NET Core |
+| AI & vision | Ollama · OpenCV · Whisper |
+| Development | Git · GitHub · VS Code |
 
-### Libraries & Frameworks
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+## Get in touch
 
-### Tools & Environments
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+I'm open to collaborating on open-source projects and programming challenges.
 
-### Languages Spoken
-* 🇪🇸 **Spanish:** Native
-* 🇺🇸 **English:** Intermediate / Technical (Documentation and code reading)
-
----
-
-## 📊 Activity & Stats
-
-<div align="center">
-  <table border="0">
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=davidsonk18&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution Streak" />
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
-  <br>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davidsonk18&theme=tokyo-night&bg_color=0D1117&hide_border=true&color=70a5fd" width="100%" alt="Activity Graph" />
-</div>
-
----
-
-## 📫 Let's Connect!
-
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/rey-david-ayala-noriega-a7b0362b2/)
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:reyayalanoriega123@gmail.com)
-
-<br>
-
-<p align="center">
-  <i>"Turning complex problems into efficient solutions."</i>
-</p>
+[LinkedIn](https://www.linkedin.com/in/rey-david-ayala-noriega-a7b0362b2/) &nbsp;·&nbsp; [Explore my repositories](https://github.com/davidsonk18?tab=repositories)
