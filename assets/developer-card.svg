@@ -1,0 +1,58 @@
+<!-- CodeShot (https://codeshot.in/docs-render); customized Tokyo Night palette. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 210" width="488" height="210">
+  <defs>
+    <style>
+
+      .code-font {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13.5px;
+        line-height: 22px;
+        font-weight: 450;
+      }
+      .ui-font {
+        font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+    </style>
+
+    <!-- Background Gradient -->
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#24283b"/>
+    </linearGradient>
+
+    <!-- Card Shadow Filter -->
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Backdrop -->
+      <rect width="100%" height="100%" fill="url(#bgGrad)" rx="16"/>
+
+  <!-- Card Window -->
+  <g filter="url(#cardShadow)">
+    <rect x="16" y="16" width="456" height="178" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Window Chrome Header -->
+          <circle cx="36" cy="37" r="5.5" fill="#FF5F56"/>
+      <circle cx="54" cy="37" r="5.5" fill="#FFBD2E"/>
+      <circle cx="72" cy="37" r="5.5" fill="#27C93F"/>
+      <text x="244" y="41" text-anchor="middle" fill="#a9b1d6" class="ui-font" font-size="12" font-weight="500" letter-spacing="0.3">david.ts</text>
+      <line x1="16" y1="58" x2="472" y2="58" stroke="#30363d" stroke-width="1"/>
+
+    <!-- Code Content -->
+    <g transform="translate(40, 82)">
+                              <text x="0" y="0" class="code-font" xml:space="preserve"><tspan fill="#7aa2f7">const</tspan><tspan fill="#D9E4F5"> david = {</tspan></text>
+                              <text x="0" y="22" class="code-font" xml:space="preserve"><tspan fill="#D9E4F5">  builds: [</tspan><tspan fill="#9ece6a">&quot;Web&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;Mobile&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;AI&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;Robotics&quot;</tspan><tspan fill="#D9E4F5">],</tspan></text>
+                              <text x="0" y="44" class="code-font" xml:space="preserve"><tspan fill="#D9E4F5">  stack: [</tspan><tspan fill="#9ece6a">&quot;React&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;TypeScript&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;C#&quot;</tspan><tspan fill="#D9E4F5">, </tspan><tspan fill="#9ece6a">&quot;Python&quot;</tspan><tspan fill="#D9E4F5">]</tspan></text>
+                              <text x="0" y="66" class="code-font" xml:space="preserve"><tspan fill="#D9E4F5">};</tspan></text>
+          </g>
+
+    <!-- CodeShot Footer Watermark Badge -->
+    <g transform="translate(376, 180)">
+      <circle cx="0" cy="-4" r="3.5" fill="#FF3D2A"/>
+      <text x="7" y="0" fill="#a9b1d6" opacity="0.85" class="ui-font" font-size="10.5" font-weight="600" letter-spacing="0.5">codeshot.in</text>
+    </g>
+  </g>
+</svg>
