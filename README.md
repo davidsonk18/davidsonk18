@@ -6,25 +6,25 @@
   [![GitHub](https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davidsonk18?tab=repositories)
 </div>
 
-## 👨‍💻 About me
+## About me
 
 I'm **Rey David**, a Software Engineering student at Universidad Autónoma de Occidente (UAdeO), Mexico.
 
 My interests bring together software development, computer vision, artificial intelligence and robotics. I enjoy taking an idea from the first prototype to a working system and learning something new along the way.
 
-- 🧠 Exploring computer vision, AI and intelligent systems.
-- ⚙️ Building software that connects applications, APIs and hardware.
-- 🤝 Open to collaborating and sharing knowledge.
+- Exploring computer vision, AI and intelligent systems.
+- Building software that connects applications, APIs and hardware.
+- Open to collaborating and sharing knowledge.
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | Description | Focus |
 | :--- | :--- | :--- |
-| 🤖 **[LittleCheeseWorks](https://github.com/davidsonk18/LittleCheeseWorks)** | Low-cost autonomous delivery robot. A university team project integrating firmware, a mobile app and a backend API. | Robotics · IoT |
-| 🥊 **Boxing Systems** | Software projects for boxing. | Sports technology |
-| 🧠 **Coach IA** | An AI coaching project. | Applied AI |
+| **[LittleCheeseWorks](https://github.com/davidsonk18/LittleCheeseWorks)** | Low-cost autonomous delivery robot. A university team project integrating firmware, a mobile app and a backend API. | Robotics · IoT |
+| **Boxing Systems** | Software projects for boxing. | Sports technology |
+| **Coach IA** | An AI coaching project. | Applied AI |
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -42,19 +42,17 @@ My interests bring together software development, computer vision, artificial in
 
 </div>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davidsonk18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub statistics" />
-  <img src="assets/debugging-round.svg" width="48%" alt="Debugging Arena: Fix one bug. Unlock two more." />
+  <img src="https://github-readme-stats.vercel.app/api?username=davidsonk18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub statistics" align="middle" />
+  <img src="assets/system-monitor.svg" width="48%" alt="Animated holographic system monitor: System online. It works on my machine." align="middle" />
 </div>
 
-## 👾 Commit arcade
+## Engineering lab
 
 <div align="center">
-  <img src="assets/commit-arcade.svg" width="98%" alt="Pac-Man navigates a maze of my GitHub contributions." />
-  <br/>
-  <sub>Powered by <a href="https://github.com/abozanona/pacman-contribution-graph">Arcade Contribution Graph</a></sub>
+  <img src="assets/system-board.svg" width="100%" alt="Animated DAVIDSONK18 circuit board with software, AI and robotics signals." />
 </div>
 
 <div align="center">
@@ -63,3 +61,4 @@ My interests bring together software development, computer vision, artificial in
 </div>
 
 <!-- Profile layout inspired by https://github.com/zyh3699/awesome-github-readme-profile -->
+<!-- Animated circuit board and holographic monitor generated using https://github.com/jihoo12/github-readme-svg (Apache-2.0). -->
