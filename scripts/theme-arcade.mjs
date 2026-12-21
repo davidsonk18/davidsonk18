@@ -13,6 +13,7 @@ const colors = new Map([
 const source = readFileSync(path, 'utf8');
 const themed = source
   .replace(/<desc>[^<]*<\/desc>/, '<desc>Arcade Contribution Graph animated from public GitHub contributions.</desc>')
-  .replace(/#[0-9a-f]{6}/gi, (color) => colors.get(color.toLowerCase()) ?? color);
+  .replace(/#[0-9a-f]{6}/gi, (color) => colors.get(color.toLowerCase()) ?? color)
+  .replace(/[ \t]+$/gm, '');
 
 writeFileSync(path, themed);
