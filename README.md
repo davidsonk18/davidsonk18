@@ -1,29 +1,59 @@
-<img src="assets/profile-header.svg" alt="Rey David — Software Engineering Student. Code, hardware and ideas in motion." width="100%" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=215&color=0:1a1b26,55:414868,100:7aa2f7&text=Rey%20David&fontColor=ffffff&fontSize=64&fontAlignY=35&desc=Software%20Engineering%20Student&descAlignY=58&descSize=20&animation=fadeIn" alt="Rey David — Software Engineering Student" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1100&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+software+that+solves+real+problems;Computer+Vision+%7C+AI+%7C+Robotics;Always+learning%2C+always+building." alt="Building software that solves real problems — Computer Vision, AI and Robotics" width="100%" />
 
-I'm a Software Engineering student at UAdeO, Mexico. I enjoy building software that interacts with the real world, from a desktop assistant that responds to voice commands to a mobile robot controlled through an app.
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-414868?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rey-david-ayala-noriega-a7b0362b2/)
+  [![GitHub](https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davidsonk18?tab=repositories)
+</div>
 
-Working with **Python, C# and web technologies**, I'm interested in local AI, backend development and robotics.
+## 👨‍💻 About me
 
-## Selected projects
+I'm **Rey David**, a Software Engineering student at Universidad Autónoma de Occidente (UAdeO), Mexico.
 
-| Project | What it's about |
-| :--- | :--- |
-| **[Pixel](https://github.com/davidsonk18/pixelasistente)** | A desktop companion with an animated face, voice recognition, speech and a local AI model powered by Ollama. <br> `Python` `Ollama` `Whisper` |
-| **[LittleCheeseWorks](https://github.com/davidsonk18/LittleCheeseWorks)** | University robotics project (fork) for a low-cost autonomous delivery robot, with a mobile app, ESP32 firmware and a backend API. <br> `ESP32` `React Native` `ASP.NET Core` |
-| **[Medical Project](https://github.com/davidsonk18/Proyectomedicouadeo)** | A C# backend for a university medical system, organized into controllers, services and repositories. <br> `C#` `.NET` |
-| **[Voice Recorder](https://github.com/davidsonk18/VoiceRecorder)** | A small Python experiment in capturing and recording audio. <br> `Python` |
+My interests bring together software development, computer vision, artificial intelligence and robotics. I enjoy taking an idea from the first prototype to a working system and learning something new along the way.
 
-## Tools of the trade
+- 🧠 Exploring computer vision, AI and intelligent systems.
+- ⚙️ Building software that connects applications, APIs and hardware.
+- 🤝 Open to collaborating and sharing knowledge.
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python · C# · JavaScript · HTML · CSS |
-| Backend & APIs | Flask · ASP.NET Core |
-| AI & vision | Ollama · OpenCV · Whisper |
-| Development | Git · GitHub · VS Code |
+## 🚀 Featured projects
 
-## Get in touch
+| Project | Description | Focus |
+| :--- | :--- | :--- |
+| 🤖 **[LittleCheeseWorks](https://github.com/davidsonk18/LittleCheeseWorks)** | Low-cost autonomous delivery robot. A university team project integrating firmware, a mobile app and a backend API. | Robotics · IoT |
+| 🥊 **Boxing Systems** | Software projects for boxing. | Sports technology |
+| 🧠 **Coach IA** | An AI coaching project. | Applied AI |
 
-I'm open to collaborating on open-source projects and programming challenges.
+## 🛠️ Tech stack
 
-[LinkedIn](https://www.linkedin.com/in/rey-david-ayala-noriega-a7b0362b2/) &nbsp;·&nbsp; [Explore my repositories](https://github.com/davidsonk18?tab=repositories)
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css&theme=dark" alt="Python, C#, JavaScript, HTML and CSS" />
+
+**Frameworks & technologies**
+
+<img src="https://skillicons.dev/icons?i=dotnet,flask,react,postgres,opencv,arduino&theme=dark" alt=".NET, Flask, React, PostgreSQL, OpenCV and Arduino" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code" />
+
+</div>
+
+## 📊 GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=davidsonk18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub statistics" />
+  <img src="https://streak-stats.demolab.com?user=davidsonk18&theme=tokyonight&hide_border=true&background=0D1117" width="48%" alt="GitHub contribution streak" />
+  <br/><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davidsonk18&theme=tokyonight" width="98%" alt="GitHub contribution activity summary" />
+</div>
+
+<div align="center">
+  <sub>Spanish · Native | English · Intermediate / Technical</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:1a1b26,55:414868,100:7aa2f7" width="100%" alt="" />
+</div>
+
+<!-- Profile layout inspired by https://github.com/zyh3699/awesome-github-readme-profile -->
