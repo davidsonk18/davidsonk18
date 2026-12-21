@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" role="img" aria-labelledby="title desc">
+  <title id="title">Debugging Arena</title>
+  <desc id="desc">A playful developer joke: fix one bug, unlock two more.</desc>
+  <style>
+    .left-glove { animation: jab-left 2.8s ease-in-out infinite; }
+    .right-glove { animation: jab-right 2.8s ease-in-out infinite; }
+    .spark { animation: spark 2.8s ease-in-out infinite; }
+    @keyframes jab-left { 0%, 35%, 65%, 100% { transform: translateX(0); } 48%, 52% { transform: translateX(11px); } }
+    @keyframes jab-right { 0%, 35%, 65%, 100% { transform: translateX(0); } 48%, 52% { transform: translateX(-11px); } }
+    @keyframes spark { 0%, 41%, 58%, 100% { opacity: 0; } 48%, 51% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .left-glove, .right-glove, .spark { animation: none; } }
+  </style>
+  <rect width="467" height="195" rx="5" fill="#0d1117"/>
+  <g font-family="Segoe UI, sans-serif">
+    <text x="25" y="34" font-size="18" font-weight="600" fill="#70a5fd">Debugging Arena</text>
+    <text x="25" y="61" font-size="12" letter-spacing="1.2" fill="#bb9af7">ROUND 99</text>
+    <text x="25" y="100" font-size="21" font-weight="600" fill="#e3e9f5">Fix one bug.</text>
+    <text x="25" y="130" font-size="21" font-weight="600" fill="#7aa2f7">Unlock two more.</text>
+    <text x="25" y="163" font-size="13" fill="#a9b1d6">difficulty: legendary</text>
+  </g>
+  <rect x="270" y="43" width="172" height="120" rx="9" fill="#161b22" stroke="#24283b"/>
+  <path d="M283 83H428M283 104H428M283 126H428" fill="none" stroke="#414868" stroke-width="1.5"/>
+  <path d="M283 140V76M428 140V76" fill="none" stroke="#6b7798" stroke-width="3" stroke-linecap="round"/>
+  <path d="M284 141L427 141L414 151H297Z" fill="#24283b"/>
+  <g class="left-glove" stroke="#7aa2f7" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M290 101V122H308L312 116L327 115Q340 112 340 99Q340 89 332 87L321 87L315 92L305 97Z" fill="#304a8b"/>
+    <path d="M309 98L309 114M317 94L324 102" fill="none" />
+    <path d="M291 106H307V117H291Z" fill="#526eb9"/>
+  </g>
+  <g class="right-glove" stroke="#bb9af7" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M422 101V122H404L400 116L385 115Q372 112 372 99Q372 89 380 87L391 87L397 92L407 97Z" fill="#694c9c"/>
+    <path d="M403 98L403 114M395 94L388 102" fill="none"/>
+    <path d="M421 106H405V117H421Z" fill="#856bb8"/>
+  </g>
+  <path class="spark" d="M357 82L352 96L359 98L353 117L369 96L361 94L366 82Z" fill="#ffc777"/>
+  <g font-family="Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle">
+    <text x="307" y="62" fill="#7aa2f7">ME</text>
+    <text x="356" y="62" fill="#9aa5ce">VS</text>
+    <text x="405" y="62" fill="#bb9af7">BUGS</text>
+  </g>
+</svg>

@@ -46,9 +46,15 @@ My interests bring together software development, computer vision, artificial in
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=davidsonk18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub statistics" />
-  <img src="https://streak-stats.demolab.com?user=davidsonk18&theme=tokyonight&hide_border=true&background=0D1117" width="48%" alt="GitHub contribution streak" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davidsonk18&theme=tokyonight" width="98%" alt="GitHub contribution activity summary" />
+  <img src="assets/debugging-round.svg" width="48%" alt="Debugging Arena: Fix one bug. Unlock two more." />
+</div>
+
+## 👾 Commit arcade
+
+<div align="center">
+  <img src="assets/commit-arcade.svg" width="98%" alt="Pac-Man navigates a maze of my GitHub contributions." />
+  <br/>
+  <sub>Powered by <a href="https://github.com/abozanona/pacman-contribution-graph">Arcade Contribution Graph</a></sub>
 </div>
 
 <div align="center">
